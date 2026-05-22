@@ -1,0 +1,59 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+nosetests.xml
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*checkpoint.ipynb
+
+# Environments
+.env
+.env.local
+.env.*.local
+env/
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+/staticfiles/
+/media/
+db.sqlite3
+*.db
+*.log
+logs/
+temp/
+.cache/
+.pytest_cache/
